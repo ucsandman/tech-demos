@@ -1,2 +1,9 @@
 # tech-demos
-Sticky monorepo of small tech demos, one app per pick under apps/&lt;slug>/.
+
+A public collection of small, independent tech demos. Each demo lives in its own folder under `apps/<slug>/`.
+
+## Run a demo
+
+```bash
+cd apps/<slug> && bun install && bun run dev
+```
