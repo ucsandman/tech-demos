@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northline Community Pantry · sample portal</title>
+    <link rel="stylesheet" href="/portal/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <p class="eyebrow">Sample data · fictional pantry</p>
+      <h1>Northline Community Pantry</h1>
+      <p class="lede">Allocate surplus lots to pickup sites. This portal is a local mock.</p>
+    </header>
+
+    <p id="status" class="status" role="status" aria-live="polite">Ready to allocate surplus lots.</p>
+
+    <main>
+      <section>
+        <h2>Surplus lots</h2>
+        <div id="lots" class="lots"></div>
+      </section>
+      <section>
+        <h2>Recorded assignments</h2>
+        <ul id="assignments" class="assignments">
+          <li class="empty">None recorded yet.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="/portal/portal.js"></script>
+  </body>
+</html>
